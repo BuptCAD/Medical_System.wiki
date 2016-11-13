@@ -215,4 +215,4 @@ appointment樣例：
 
 result|datum
 ----|----
-是否成功|医生信息
+是否成功|預約詳情
