@@ -139,6 +139,7 @@ result|datum
 参数|类型|默认值|是否必传|说明
 ----|---|------|-------|----
 outpatientId|string||是|门诊Id
+week|string||否|放號的星期
 
 返回值：
 
