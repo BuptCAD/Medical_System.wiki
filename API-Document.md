@@ -106,11 +106,11 @@ result|datum
 ----|----
 是否成功|门诊信息
 
-## 1.2 outpatient_outpatient_list
+## 1.2 outpatient_doctor_list
 
 接口简介：根据门诊outpatientId获得门诊所有的医生列表
 
-接口url:``~/framework/outpatient/outpatient_outpatient_list/``
+接口url:``~/framework/outpatient/outpatient_doctor_list/``
 
 请求类型：POST/GET
 
@@ -125,6 +125,27 @@ outpatientId|string||是|门诊Id
 result|datum
 ----|----
 是否成功|医生列表
+
+## 1.3 outpatient_releasenum_list
+
+接口简介：根据门诊outpatientId获得门诊所有的放號列表
+
+接口url:``~/framework/outpatient/outpatient_releasenum_list/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+outpatientId|string||是|门诊Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|放號列表
+
 
 # 4.Doctor
 
