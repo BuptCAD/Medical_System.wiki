@@ -83,3 +83,45 @@ sectionId|string||是|科室Id
 result|datum
 ----|----
 是否成功|门诊列表
+
+# 3.Outpatient
+
+## 1.1 outpatient_info
+
+接口简介：根据outpatientId获得门诊的信息
+
+接口url:``~/framework/outpatient/outpatient_info/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+outpatientId|string||是|门诊Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|医院信息
+
+## 1.2 outpatient_outpatient_list
+
+接口简介：根据门诊outpatientId获得门诊所有的医生列表
+
+接口url:``~/framework/outpatient/outpatient_outpatient_list/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+outpatientId|string||是|门诊Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|门诊列表
