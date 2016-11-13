@@ -104,7 +104,7 @@ outpatientId|string||是|门诊Id
 
 result|datum
 ----|----
-是否成功|医院信息
+是否成功|门诊信息
 
 ## 1.2 outpatient_outpatient_list
 
@@ -124,4 +124,46 @@ outpatientId|string||是|门诊Id
 
 result|datum
 ----|----
-是否成功|门诊列表
+是否成功|医生列表
+
+# 4.Doctor
+
+## 1.1 doctor_info
+
+接口简介：根据doctorId获得医生的信息
+
+接口url:``~/framework/doctor/doctor_info/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+doctorId|string||是|医生Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|医生信息
+
+## 1.2 doctor_doctor_list
+
+接口简介：根据医生doctorId获得医生所有的放号列表
+
+接口url:``~/framework/doctor/doctor_doctor_list/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+doctorId|string||是|医生Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|放号列表
