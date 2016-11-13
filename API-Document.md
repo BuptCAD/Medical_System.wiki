@@ -189,3 +189,28 @@ doctorId|string||是|医生Id
 result|datum
 ----|----
 是否成功|放号列表
+
+# 5.Appointment
+## 1.1 create_appointment
+
+接口简介：創建預約
+
+接口url:``~/framework/appointment/create_appointment/``
+
+请求类型：POST
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+appointment|拼接為一盒字典（jsonobject）||是|医生Id
+
+appointment樣例：
+
+"id":"1","doctorid":"03b366c3-954f-42b7-8b9c-e84a39725128","customerid":"3bd510c6-bb78-452b-8800-e96803102c97","realseid":"4d76a781-677e-4d33-a408-9e13c2d4c0e3","idcard":"123","type":null,"sectionname":"xxx","outpatientname":"xxx","appointdate":"2016-11-13 21:20:48","cost":10.0,"telephone":"123","customername":"hhhh","doctorname":"xxx","sectionarea":"xxx"}
+
+返回值：
+
+result|datum
+----|----
+是否成功|医生信息
