@@ -207,7 +207,9 @@ appointment|拼接為一盒字典（jsonobject）||是|医生Id
 
 appointment樣例：
 
-"id":"1","doctorid":"03b366c3-954f-42b7-8b9c-e84a39725128","customerid":"3bd510c6-bb78-452b-8800-e96803102c97","realseid":"4d76a781-677e-4d33-a408-9e13c2d4c0e3","idcard":"123","type":null,"sectionname":"xxx","outpatientname":"xxx","appointdate":"2016-11-13 21:20:48","cost":10.0,"telephone":"123","customername":"hhhh","doctorname":"xxx","sectionarea":"xxx"}
+{"id":"23829uud87-e",
+"doctorid":"03b366c3-954f-42b7-8b9c-e84a39725128",
+"customerid":"3bd510c6-bb78-452b-8800-e96803102c97","realseid":"4d76a781-677e-4d33-a408-9e13c2d4c0e3","idcard":"123","type":null,"sectionname":"xxx","outpatientname":"xxx","appointdate":"2016-11-13 21:20:48","cost":10.0,"telephone":"123","customername":"hhhh","doctorname":"xxx","sectionarea":"xxx"}
 
 返回值：
 
