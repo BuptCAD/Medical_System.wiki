@@ -41,3 +41,45 @@ hostId|string||是|医院Id
 result|datum
 ----|----
 是否成功|科室列表
+
+# 2.Section
+
+## 1.1 section_info
+
+接口简介：根据sectionId获得科室的信息
+
+接口url:``~/framework/section/section_info/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+sectionId|string||是|科室Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|医院信息
+
+## 1.2 section_outpatient_list
+
+接口简介：根据科室sectionId获得科室所有的门诊列表
+
+接口url:``~/framework/section/section_outpatient_list/``
+
+请求类型：POST/GET
+
+接口参数：
+
+参数|类型|默认值|是否必传|说明
+----|---|------|-------|----
+sectionId|string||是|科室Id
+
+返回值：
+
+result|datum
+----|----
+是否成功|门诊列表
