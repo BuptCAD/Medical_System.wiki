@@ -1,4 +1,4 @@
-#All AP will be listed here!
+#All API will be listed here!
 
 # 1.Hospital
 
